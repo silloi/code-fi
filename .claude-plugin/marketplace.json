@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "code-fi",
+  "owner": {
+    "name": "silloi"
+  },
+  "metadata": {
+    "description": "Lofi BGM for AI coding sessions"
+  },
+  "plugins": [
+    {
+      "name": "lofi",
+      "description": "Auto-play lofi BGM during AI coding sessions",
+      "source": "./",
+      "category": "productivity",
+      "license": "MIT",
+      "homepage": "https://github.com/silloi/code-fi"
+    }
+  ]
+}
